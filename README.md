@@ -1,16 +1,21 @@
-## Hi there 👋
+ # Hi there 👋 I'm Rohit
 
-<!--
-**rohitlal2006/rohitlal2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student  
+💻 Interested in Open Source, AI & Web Development  
+🚀 GSSoC Contributor 2026  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- C++
+- Python
+- HTML/CSS
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- Data Structures & Algorithms
+- Open Source Contribution
+- AI Applications
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/rohit-lal-4004b8377/
+
+⭐ Thanks for visiting my profile!
