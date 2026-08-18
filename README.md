@@ -5,8 +5,8 @@
 🚀 GSSoC Contributor 2026  
 
 ## 🔧 Skills
+-Java
 - C++
-- Python
 - HTML/CSS
 - Git & GitHub
 
